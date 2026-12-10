@@ -1,0 +1,2 @@
+# 刷入设备需要（提取/打包只用标准库 + bin/ipccx.exe）
+pymobiledevice3==11.63.0

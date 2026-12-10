@@ -1,0 +1,41 @@
+# secrets & local config / 密钥与本机配置
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+secrets*
+credentials*
+*.local.*
+
+# caches, logs, backups / 缓存、日志、备份
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.log
+*.bak*
+*.orig
+*.tmp
+*~
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# build output & packages / 构建产物与打包文件
+*.zip
+*.7z
+*.rar
+release/
+dist/
+build/
+
+# project / 本项目
+.venv/
+.venv.bak-*/
+bin/
+wheels/
+cache/
+output/
+*.ipsw
+*.ipcc
